@@ -5,7 +5,7 @@
   "timezone": "America/Los_Angeles",
   "publishTime": "09:00",
   "startsOn": "2026-10-16",
-  "endsOn": "2027-04-15",
+  "endsOn": "2027-04-22",
   "entries": [
     {
       "id": "what-is-concierge-medicine",
@@ -292,10 +292,22 @@
       "brief": "A downloadable-in-spirit checklist of questions across staffing, systems, coverage and succession, with clear links to deeper guides.",
       "internalLink": "/resources",
       "sourceGuidance": "Existing journal articles, BACP resources and updated authoritative sources."
+    },
+    {
+      "id": "year-end-operations-checklist",
+      "date": "2027-04-16",
+      "title": "A Year-End Checklist for Concierge Practices",
+      "format": "Feature",
+      "category": "Practice operations",
+      "primaryKeyword": "concierge practice year-end checklist",
+      "brief": "Published out of sequence on an explicit instruction. This slot exists because every article needs a calendar brief; the issue itself ran as the 2026-12-01 newsletter.",
+      "internalLink": "/services",
+      "sourceGuidance": "TurnKeyMD, AMA and Fortune Law year-end lists for housekeeping items; CMS for the Stark non-monetary compensation limit."
     }
   ],
   "manuallyPublishedSlugs": [
     "what-is-concierge-medicine",
-    "questions-before-joining-concierge-practice"
+    "questions-before-joining-concierge-practice",
+    "year-end-operations-checklist"
   ]
 }
