@@ -1,0 +1,202 @@
+{
+  "slug": "year-end-operations-checklist",
+  "title": "A Year-End Checklist for Concierge Practices",
+  "description": "A year-end checklist written for independent concierge practices: the contracts and filings that expire quietly, the high-touch work December is actually for, the Stark limit on gifts to referring physicians, and the career questions whose lead times run in quarters.",
+  "excerpt": "Most year-end advice written for physicians is really about collections and deductibles, which is somebody else's list. What a membership practice has to finish in December, and the one item worth more than all of them.",
+  "category": "Practice operations",
+  "format": "Feature",
+  "status": "published",
+  "publishedAt": "2026-12-01T09:00:00-08:00",
+  "modifiedAt": "2026-12-02T12:00:00-08:00",
+  "author": "Blue Angel Journal",
+  "aiAssisted": true,
+  "intro": "Most year-end checklists mix two kinds of item, and the mixing is what makes them useless. Some have a date attached and a consequence for missing it. The rest are good intentions that have been on the list since spring and will still be there in March. Missing the first kind costs money; doing the second kind in February costs nothing at all.",
+  "takeaways": [
+    "Most year-end advice written for physicians is about collections and deductibles, which is the wrong list for a practice whose revenue arrives as membership fees.",
+    "Contracts and auto-renewals are the items that expire quietly: vendor agreements, subscriptions, equipment leases and service contracts all renew unless somebody reads the notice period in December.",
+    "A holiday gift to a physician who refers to you is regulated remuneration. The Stark non-monetary compensation limit is $535 for 2026 and $555 for 2027, aggregate across the calendar year.",
+    "The item with no deadline is the one most worth the hour: what you want to change next year, whether retirement is near enough to plan for, and whether the panel justifies a second physician."
+  ],
+  "sections": [
+    {
+      "id": "sort-the-list",
+      "title": "Sort the list before you work it",
+      "paragraphs": [
+        "This one is sorted, and it is sorted for a concierge practice. Most year-end advice written for physicians is really about collections, deductibles and payer platforms, which is the right list for a clinic that lives on claims and the wrong one for a practice whose revenue arrives as membership fees. Our October 27 issue set out what separates the two. What follows assumes the second."
+      ]
+    },
+    {
+      "id": "business-housekeeping",
+      "title": "Business housekeeping",
+      "paragraphs": [
+        "These are the items that apply whatever your payer mix, and they are the ones that quietly expire. Contracts and auto-renewals belong at the top, as TurnKeyMD's year-end planning list has them: vendor agreements, software subscriptions, equipment leases and service contracts all renew on their own unless somebody reads the notice period in time. December is when that is still possible.",
+        "Build next year's budget before January rather than during it, across staffing, benefits, technology and marketing. Talk to your accountant about the timing of any equipment purchase, because when it lands decides which year it is deducted in. Order the workplace posters that change on January 1st and reread the handbook while you are there. Count what you carry and purge what has expired. Archive records against your own retention policy. And hold the annual meeting your entity requires and keep the minutes, which the Fortune Law Firm's checklist lists among its year-end compliance items and which is the cheapest piece of corporate hygiene there is.",
+        "Review the policies rather than letting them roll. Malpractice first, then anything else the practice carries, and check that any independent contractor working under your roof holds their own coverage and names the practice as an additional insured. The AMA's year-end list adds the one most practices skip: match staffing to the schedule you have actually built, not the one you had in March."
+      ]
+    },
+    {
+      "id": "medicare-date",
+      "title": "If you still bill Medicare, one date",
+      "paragraphs": [
+        "Only for practices that bill: the MIPS exception application closes December 31st and has no January version, eligibility is finalized this month, and the window to submit 2026 data runs January 4th to March 31st. The CMS Quality Payment Program timeline has all of it. If your practice does not bill Medicare for primary care, none of that is yours, and the rest of this page is."
+      ]
+    },
+    {
+      "id": "vendors-renewals",
+      "title": "Vendors, renewals, and two security questions specific to this year",
+      "paragraphs": [
+        "On October 21st the PHP project released fixes for two critical flaws in PHP, which runs a large share of practice websites and patient-facing forms, and CISA, the federal cybersecurity agency, together with the NSA and the FBI, urged organizations to patch immediately. For most practices this is a question for whoever hosts your site rather than work anyone does in-house. Ask in writing whether they have patched, and keep the answer.",
+        "The same week, Quest Diagnostics said it had learned of unauthorized access to its Quanum Lab Services Manager, the system some clients use to order tests and view results, and that an unauthorized party had reached certain patient records. The scope was still undetermined when it was reported. If you order through that system, the December work is a plan for ordering and retrieving results if access is interrupted, and an agreed answer for the patient who asks whether their results were exposed.",
+        "For the renewals themselves the questions do not change from year to year: what the service level actually commits to, what happens to your data if you leave, who owns an integration when it breaks, and whether the renewal price is the price you were quoted. Ask them in December, while the other party still wants your signature."
+      ]
+    },
+    {
+      "id": "money-items",
+      "title": "The money items",
+      "paragraphs": [
+        "Reconciliations are worth doing while the year is still fresh: membership billing against the current member list, the vendor spend you meant to review in June, and any payment that failed quietly and was never chased. In a membership practice, membership billing is the revenue cycle rather than an administrative detail, so December is a good month to confirm who is actually being charged what and, more to the point, who is not."
+      ]
+    },
+    {
+      "id": "holiday-coverage",
+      "title": "Coverage over the holidays",
+      "paragraphs": [
+        "Decide the coverage schedule before December rather than during it. Who is on, which days, how a patient reaches them, what a covering clinician can do with the chart, and what the office says when someone calls. A practice whose membership promises access has made a promise that does not pause for a holiday, and the distance between that promise and the week of December 28th is where relationship-based practices lose people."
+      ]
+    },
+    {
+      "id": "high-touch",
+      "title": "The high-touch things, which are the whole point",
+      "paragraphs": [
+        "A membership practice is bought for attention, and December is when attention is cheapest to give and most noticed. Write the patients a letter. Not a portal notification about holiday hours and not a newsletter, but a short note that says what the year looked like from your side of the desk and what you are doing in the next one. Most people in your panel will not get another one from any clinician they see.",
+        "Remember the specialists too. The people who take your referrals and call you back the same day are a large part of why the model works, and almost nobody thanks them. A gift is the obvious gesture, and it is also the one item on this page with a hard legal edge, because a gift to a physician who refers to you is regulated remuneration rather than a courtesy.",
+        "The rule is the Stark law's non-monetary compensation exception, which caps what an entity may give a physician across a whole calendar year. For 2026 that figure is $535, and CMS updates it every year for inflation; it rises to $555 for 2027. It is an aggregate, so a holiday gift competes with everything else given to that physician in the same year, and a separate medical staff incidental benefit limit of under $46 per occasion sits alongside it. The Anti-Kickback Statute is a different analysis again. None of that is a reason to skip the gesture, and all of it is a reason to know the number before choosing the gift. We are glad to walk through the thresholds with any practice that wants to before December."
+      ]
+    },
+    {
+      "id": "taking-stock",
+      "title": "Taking stock of where you are",
+      "paragraphs": [
+        "The last item carries no deadline and is the one most worth the hour. Year-end is the only moment the calendar reliably offers to ask what you want the practice to look like, and the questions are plain. Is there anything about how you are working that you want to change next year? Is retirement near enough to be a plan rather than a notion? Is the panel at the size where a second physician stops being a luxury and starts being the thing that protects your evenings?",
+        "Each of those has a lead time measured in quarters rather than weeks. A succession conversation that begins in December is a different conversation from one that begins after someone has already decided to leave, and bringing in a supporting physician takes longer than anyone plans for once credentialing and introductions are counted. If any of it is on your mind for next year, the support we provide is built for exactly that stretch, and the right time to say so is now rather than in June."
+      ]
+    },
+    {
+      "id": "what-can-wait",
+      "title": "What can wait",
+      "paragraphs": [
+        "The website refresh, the new intake form, the policy manual nobody has opened since it was written, the system migration. None of these has a date attached, none improves for being done in the last two weeks of December, and every one competes with the items above. February is a better month for all four, and saying so out loud is usually what stops them from eating January."
+      ]
+    },
+    {
+      "id": "takeaway",
+      "title": "The takeaway",
+      "paragraphs": [
+        "Two things on this page carry a real date: the contracts that renew without asking you, and, if you bill Medicare, December 31st. Everything else is scheduling rather than deadline, and telling those two apart is the only thing that makes a year-end list usable.",
+        "The rest is the part no checklist written for a clinic will tell you. The letter and the thank-you are not housekeeping, and neither is the hour spent deciding what you want next year to look like. They are the practice."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which year-end items actually carry a deadline?",
+      "answer": "Two. The contracts that renew on their own unless you give notice, which is why vendor agreements, subscriptions and equipment leases belong at the top of a December list. And, only if your practice bills Medicare, December 31st, when the MIPS exception application window closes and eligibility is finalized. Everything else on a normal year-end list is scheduling rather than deadline."
+    },
+    {
+      "question": "Can a concierge practice send holiday gifts to specialists who refer patients?",
+      "answer": "Yes, within a limit. A gift to a physician who refers to you is regulated remuneration rather than a courtesy, and the Stark law's non-monetary compensation exception caps what an entity may give one physician across a calendar year. CMS sets that figure at $535 for 2026 and $555 for 2027, and it is an aggregate, so a holiday gift counts alongside anything else given that year. A separate medical staff incidental benefit limit of under $46 per occasion sits beside it, and the Anti-Kickback Statute is a separate analysis."
+    },
+    {
+      "question": "What should a concierge practice do in December that a traditional clinic would not?",
+      "answer": "The high-touch work. A short letter to patients that says what the year looked like and what is coming, rather than a portal notice about holiday hours. A thank-you to the specialists who take referrals and call back the same day. And an hour spent deciding what you want the practice to look like next year, because succession, retirement and bringing in a supporting physician all have lead times measured in quarters."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "TurnKeyMD: Medical practice year-end planning, October 2 2026",
+      "url": "https://www.turnkeymd.com/blog/medical-practice-year-end-planning",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "id": "s2",
+      "label": "AMA: A physician private practice do-list for a strong year-end finish, November 10 2025",
+      "url": "https://www.ama-assn.org/practice-management/private-practices/physician-private-practice-do-list-strong-year-end-finish",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "id": "s3",
+      "label": "Fortune Law Firm: Year-end checklist for medical practice owners, December 13 2023",
+      "url": "https://fortune.law/blog/2023/12/13/year-end-checklist-for-medical-practice-owners-ensuring-success-into-the-new-year",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "id": "s4",
+      "label": "CMS: Physician self-referral CPI-U updates, non-monetary compensation limit",
+      "url": "https://www.cms.gov/medicare/regulations-guidance/physician-self-referral/cpi-u-updates",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "id": "s5",
+      "label": "CMS: Quality Payment Program timeline, 2026 performance year",
+      "url": "https://qpp.cms.gov/resources/timeline",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "id": "s6",
+      "label": "Medical Economics: Two cyber alerts in one week, PHP2Shell and the Quest incident, October 23 2026",
+      "url": "https://www.medicaleconomics.com/view/two-cyber-alerts-in-one-week-what-physicians-need-to-do-about-php2shell-and-the-quest",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "id": "s7",
+      "label": "Blue Angel Journal: What is concierge medicine, October 27 2026",
+      "url": "https://blueangelclinical.com/blog/what-is-concierge-medicine",
+      "checkedOn": "2026-12-02"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "What is concierge medicine",
+      "href": "/blog/what-is-concierge-medicine"
+    },
+    {
+      "label": "Practice support",
+      "href": "/services"
+    }
+  ],
+  "inlineLinks": [
+    {
+      "label": "Our October 27 issue",
+      "href": "/blog/what-is-concierge-medicine"
+    },
+    {
+      "label": "TurnKeyMD's year-end planning list",
+      "href": "https://www.turnkeymd.com/blog/medical-practice-year-end-planning"
+    },
+    {
+      "label": "the Fortune Law Firm's checklist",
+      "href": "https://fortune.law/blog/2023/12/13/year-end-checklist-for-medical-practice-owners-ensuring-success-into-the-new-year"
+    },
+    {
+      "label": "The AMA's year-end list",
+      "href": "https://www.ama-assn.org/practice-management/private-practices/physician-private-practice-do-list-strong-year-end-finish"
+    },
+    {
+      "label": "The CMS Quality Payment Program timeline",
+      "href": "https://qpp.cms.gov/resources/timeline"
+    },
+    {
+      "label": "two critical flaws in PHP",
+      "href": "https://www.medicaleconomics.com/view/two-cyber-alerts-in-one-week-what-physicians-need-to-do-about-php2shell-and-the-quest"
+    },
+    {
+      "label": "CMS updates it every year",
+      "href": "https://www.cms.gov/medicare/regulations-guidance/physician-self-referral/cpi-u-updates"
+    },
+    {
+      "label": "the support we provide",
+      "href": "/services"
+    }
+  ]
+}
